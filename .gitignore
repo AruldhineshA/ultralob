@@ -1,0 +1,17 @@
+build/
+out/
+cmake-build-*/
+*.o
+*.a
+*.so
+*.exe
+*.obj
+*.pdb
+*.log
+vgcore.*
+callgrind.out.*
+cachegrind.out.*
+perf.data*
+compile_commands.json
+.vscode/
+.idea/
